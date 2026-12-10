@@ -1,0 +1,6 @@
+Con Node.js 22 y el backend abierto, desde esta carpeta:
+npm install
+npm test
+npm run dev
+Abra la URL local indicada. Para administrar use admin y la clave elegida en la terminal del backend.
+Para verificar la compilación: npm run build
