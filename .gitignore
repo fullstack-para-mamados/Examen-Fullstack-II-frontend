@@ -1,0 +1,24 @@
+# Java / Maven
+**/target/
+*.class
+
+# Node / Vite
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Base de datos SQLite local
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.db-journal
+
+# Archivos locales y secretos
+**/.env
+**/.env.*
+!**/.env.example
+
+# Registros y archivos del sistema
+*.log
+.DS_Store
+Thumbs.db
